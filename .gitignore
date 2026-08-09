@@ -1,0 +1,13 @@
+# Zed build artifacts
+target/
+*.wasm
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Editor config (add your own if desired)
+.vscode/
+.idea/
