@@ -200,12 +200,12 @@
             "font_weight": null
           },
           "comment": {
-            "color": "#5d636fff",
+            "color": "#8a93a8ff",
             "font_style": null,
             "font_weight": null
           },
           "comment.doc": {
-            "color": "#878e98ff",
+            "color": "#8a93a8ff",
             "font_style": null,
             "font_weight": null
           },
@@ -235,7 +235,7 @@
             "font_weight": 700
           },
           "enum": {
-            "color": "#DE2323FF",
+            "color": "#3fb9ddff",
             "font_style": null,
             "font_weight": null
           },
@@ -245,17 +245,17 @@
             "font_weight": null
           },
           "hint": {
-            "color": "#788ca6ff",
+            "color": "#8a93a8ff",
             "font_style": null,
             "font_weight": null
           },
           "keyword": {
-            "color": "#E810EBFF",
+            "color": "#e877eaff",
             "font_style": null,
             "font_weight": null
           },
           "label": {
-            "color": "#0F75D9FF",
+            "color": "#e877eaff",
             "font_style": null,
             "font_weight": null
           },
@@ -265,7 +265,7 @@
             "font_weight": null
           },
           "link_uri": {
-            "color": "#4ACCE0FF",
+            "color": "#2fb0d8ff",
             "font_style": null,
             "font_weight": null
           },
@@ -280,7 +280,7 @@
             "font_weight": null
           },
           "operator": {
-            "color": "#16BDF5FF",
+            "color": "#2fb0d8ff",
             "font_style": null,
             "font_weight": null
           },
@@ -290,7 +290,7 @@
             "font_weight": null
           },
           "preproc": {
-            "color": "#dce0e5ff",
+            "color": "#e877eaff",
             "font_style": null,
             "font_weight": null
           },
@@ -340,12 +340,12 @@
             "font_weight": null
           },
           "selector.pseudo": {
-            "color": "#5E9ADBFF",
+            "color": "#e877eaff",
             "font_style": null,
             "font_weight": null
           },
           "string": {
-            "color": "#D6B4D6FF",
+            "color": "#c3a2c3ff",
             "font_style": null,
             "font_weight": null
           },
@@ -375,7 +375,7 @@
             "font_weight": null
           },
           "text.literal": {
-            "color": "#a1c181ff",
+            "color": "#c3a2c3ff",
             "font_style": null,
             "font_weight": null
           },
@@ -385,7 +385,7 @@
             "font_weight": 400
           },
           "type": {
-            "color": "#05CDFFFF",
+            "color": "#3fb9ddff",
             "font_style": null,
             "font_weight": null
           },
